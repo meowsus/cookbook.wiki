@@ -10,7 +10,7 @@ A user should be able to input any "source" (using online recipe URLs for the MV
 
 As a user I should be able to
 
-- [ ] input the URL of a recipe I've found on the internet and have that page's content be scraped for the main recipe content
+- [x] input the URL of a recipe I've found on the internet and have that page's content be scraped for the main recipe content
 - [ ] save the scraped recipe content as the starting point, or base recipe, in history
 - [ ] modify the recipe over time using natural language feedback, adding to recipe history
   - e.g. "This was the first time I made this recipe and found it to be bland. Let's make a new version that spices things up a little bit."
