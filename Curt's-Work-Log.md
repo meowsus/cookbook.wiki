@@ -1,3 +1,17 @@
+# September 6 2025:
+
+## Improving API responses
+
+I wanted the API to respond consistently, but went back and forth on the implementation. I landed on a consistent, semantic HTTP response where 2xx returns the data and 4xx/5xx returns an error code and potentially a validation object. I used Claude to validate my assumptions about API design. ([ref](https://github.com/meowsus/cookbook/pull/13))
+
+## Improving form validation responses
+
+Similar to the API responses, I wanted to use `flattenErrors` over `treeifyErrors`. It makes things a lot clearer on the frontend, dividing between form-level and field-level errors.
+
+## More branch improvements 
+
+I made some changes to the way we are managing PRs. I'm enforcing a linear history in `main` via squashing or rebasing. I just futzed around in the repo settings and hopefully it won't cause any issues. It's like every time I turn away, when I look back GitHub's settings have become more confusing than ever.
+
 # September 5 2025:
 
 ## Pegging the Nodejs verison to 22.19.0
