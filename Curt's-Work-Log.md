@@ -6,7 +6,7 @@ I wanted the API to respond consistently, but went back and forth on the impleme
 
 ## Improving form validation responses
 
-Similar to the API responses, I wanted to use `flattenErrors` over `treeifyErrors`. It makes things a lot clearer on the frontend, dividing between form-level and field-level errors.
+Similar to the API responses, I wanted to use `flattenErrors` over `treeifyErrors`. It makes things a lot clearer on the frontend, dividing between form-level and field-level errors. ([ref](https://github.com/meowsus/cookbook/pull/14))
 
 ## More branch improvements 
 
