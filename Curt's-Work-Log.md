@@ -1,4 +1,4 @@
-# Sep 5 2025:
+# September 5 2025:
 
 ## Pegging the Nodejs verison to 22.19.0 ([ref](https://github.com/meowsus/cookbook/commit/eee39cefcf3343c15ba7e351cd9053d898e04e93))
 
