@@ -4,6 +4,10 @@
 
 It's not necessary now, but while I wait for Joe to complete the next chunk of the core functionality ([here](https://github.com/meowsus/cookbook/issues/1)) I'm looking for some quick overall healthy DX wins. Having seeds in here early seems like a good choice, especially before we add another, interconnected model. ([ref](https://github.com/meowsus/cookbook/pull/15))
 
+## Adding magic link authentication
+
+This is way overkill at the moment, but if we ever want to host this thing anywhere, we'll need it. I'm opting for a docker container that runs `smtp4dev` for right now, and using `nodemailer` to fire off the magic links. ([ref](https://github.com/meowsus/cookbook/pull/16)) 
+
 # September 6 2025:
 
 ## Improving API responses
