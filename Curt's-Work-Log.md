@@ -1,3 +1,9 @@
+# September 13 2025:
+
+## Noodling on User -> Source relationship
+
+I wrote up a RFC ticket with some thoughts about whether or not Sources should be tightly coupled to Users. ([ref](https://github.com/meowsus/cookbook/issues/22))
+
 # September 8-12 2025:
 
 Sorry. I did a flurry of manic updates this week. I totally forgot to update the log :wood:.
