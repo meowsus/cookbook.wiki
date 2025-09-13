@@ -1,3 +1,31 @@
+# September 8-12 2025:
+
+Sorry. I did a flurry of manic updates this week. I totally forgot to update the log :wood:.
+
+## Adding error boundaries
+
+Simple, elegant, error boundaries. Fresh from the documentation. ([ref](https://github.com/meowsus/cookbook/pull/20))
+
+## Creating a user after authentication
+
+This being my first rodeo with Auth.js, their documentation misled me into thinking that they handled post-authentication user creation. Upon reflection, that was a goofy assumption, but it took me a while to figure out what was happening, because the `session` object exported from the `auth` function contained a `user` property with some basic information being pulled from the tables that the documentation led me to create. Anyway, I started off by throwing the entire User record into `session.user` but backed out and am now only augmenting the response with the `user.id`, which is really the only thing we care about at this point. ([ref](https://github.com/meowsus/cookbook/pull/17))
+
+## Clean up
+
+These tasks appeared along the road to User -> Source association
+
+### API response types
+
+There was some leftover cruft around API response types, which I addressed and made much simpler. ([ref](https://github.com/meowsus/cookbook/pull/18/files))
+
+### Server action responses
+
+More consistency around how server actions respond. Now the server will respond with an `error` of type `String` and the current, objectified form data to ensure that the form remains filled after it's submitted with invalid data. ([ref](https://github.com/meowsus/cookbook/pull/19))
+
+## User -> Source association
+
+Now Sources belong to a user, the way God intended. ([ref](https://github.com/meowsus/cookbook/pull/21))
+
 # September 7 2025:
 
 ## Adding seed data
