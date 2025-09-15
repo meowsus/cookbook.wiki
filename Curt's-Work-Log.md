@@ -1,3 +1,15 @@
+# September 14 2025:
+
+## Basic design system
+
+While waiting on the Recipe model to merge I chose to explore Shadcn and implement Storybook. This isn't the right time to be doing UI work, but while Joe works on the Recipe bit I'm trying to position ourselves for the best DX and UI possible. ([ref](https://github.com/meowsus/cookbook/pull/23))
+
+## React Hook Form exploration
+
+I did a bit of exploring into the confluence of RHF & `useActionState` (again). `useActionState` is great. There's virtually no boilerplate. Unfortunately it does nothing for client-side validation, forcing a full request to be made before the user can be shown anything. The RHF community is left to create workarounds for its usage with this hook, and there is little consensus on how to best approach the problem of using Zod to supply both frontend and backend validation using these libraries.
+
+Still, I tried a spike and wasn't displeased with the prevailing workaround to this problem. However, when the `CreateSourceForm` submitted I hit a unique constraint error coming from Prisma, which was caught not by the action but by the error boundary. Remembering that the Next docs say to avoid try/catch and throw in server actions I was curious what the best way to handle this was, which is when I stumbled upon `next-safe-action` which helps solve this problem. An added boon is that it has a RHF adapter, so I'm going to try a spike on this tomorrow. ([ref](https://github.com/meowsus/cookbook/issues/10#issuecomment-3289656921))
+
 # September 13 2025:
 
 ## Noodling on User -> Source relationship
@@ -40,7 +52,7 @@ It's not necessary now, but while I wait for Joe to complete the next chunk of t
 
 ## Adding magic link authentication
 
-This is way overkill at the moment, but if we ever want to host this thing anywhere, we'll need it. I'm opting for a docker container that runs `smtp4dev` for right now, and using `nodemailer` to fire off the magic links. ([ref](https://github.com/meowsus/cookbook/pull/16)) 
+This is way overkill at the moment, but if we ever want to host this thing anywhere, we'll need it. I'm opting for a docker container that runs `smtp4dev` for right now, and using `nodemailer` to fire off the magic links. ([ref](https://github.com/meowsus/cookbook/pull/16))
 
 # September 6 2025:
 
@@ -52,7 +64,7 @@ I wanted the API to respond consistently, but went back and forth on the impleme
 
 Similar to the API responses, I wanted to use `flattenErrors` over `treeifyErrors`. It makes things a lot clearer on the frontend, dividing between form-level and field-level errors. ([ref](https://github.com/meowsus/cookbook/pull/14))
 
-## More branch improvements 
+## More branch improvements
 
 I made some changes to the way we are managing PRs. I'm enforcing a linear history in `main` via squashing or rebasing. I just futzed around in the repo settings and hopefully it won't cause any issues. It's like every time I turn away, when I look back GitHub's settings have become more confusing than ever.
 
