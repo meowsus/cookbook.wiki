@@ -1,3 +1,15 @@
+# September 15-21 2025:
+
+## Hell on earth: React Hook Form plus Next Safe Action
+
+Don't you think for a second I've been snoozing on this. I've been racking my brain to try to figure out how to progressively enhance Next.js forms _while_ using `next-safe-action` and `react-hook-form` with Server Actions. I've been all over the place.
+
+Like, I want client and server side validation. We have a server action that can be supplied to the form's `action` prop. We also have an `onSubmit` prop that should be able to defer to the action _or_ just use the action if JavaScript is disabled.
+
+That's where the thought started. From there things ballooned out. Next.js pretty much says "use basic HTML validation for the client." That's not great. Plus, if your server actions need to be stateful, you need to make them client components anyway, which means they won't work if JavaScript is disabled, _even though they absolutely could_.
+
+I know that I'm missing something simple, but now we have a PR for a lot of crap we only need in about half of the forms. I don't want to think anymore. ([ref](https://github.com/meowsus/cookbook/pull/33))
+
 # September 14 2025:
 
 ## Basic design system
