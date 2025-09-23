@@ -1,3 +1,11 @@
+# September 23 2025:
+
+## Removing ShadCN & Storybook
+
+I don't like ShadCN's dependency on React Hook Form. I just reverted the work [here](https://github.com/meowsus/cookbook/pull/23) in [here](https://github.com/meowsus/cookbook/pull/36).
+
+This comes after last weeks struggle with server actions. No matter what, to leverage ShadCN, I'd need React Hook Form to use their form components. I wrote about the experience [here](https://meowsus.github.io/2025/09/21/Sunday.html). I'm still convinced we can get very far by not using a client-side form validation library and I'd like to run at it again, after reflecting on my first attempt [here](https://github.com/meowsus/cookbook/pull/33).
+
 # September 15-21 2025:
 
 ## Hell on earth: React Hook Form plus Next Safe Action
