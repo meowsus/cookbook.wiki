@@ -1,3 +1,25 @@
+# September 24-26 2025:
+
+## Add daisyUI
+
+We're now using [daisyUI](https://daisyui.com/components/) which is much more agnostic and far less prescriptive. The only dependency is tailwind. One thing we've lost is the react component abstraction. `<Button variant="destructive" ...>` would be `<button className="btn btn--accent" ...>`, for example. So we have styles but no real design system. I should bring back Storybook now, before we start peppering these classnames around too hard. ([ref](https://github.com/meowsus/cookbook/pull/39))
+
+## Back to Next Safe Action
+
+We're back to using [`next-safe-action`](https://next-safe-action.dev/) after my temper tantrum last week. This form is what I was the missing piece:
+
+```tsx
+const { execute, input, isPending, result } = useAction(createSourceAction);
+```
+
+`next-safe-action` returns the user's input along with the executable action, pending state, and result. You can snag said input and use it inside of form fields via:
+
+```tsx
+defaultValue={((input as FormData)?.get("url") as string) ?? ""}
+```
+
+This doesn't work with JavaScript disabled but neither will things like source creation, since they hinge on async API calls. Oh, that reminds me, I should probably run a spike to see if we can ditch the API in favor of server actions and optimistic returns. ([ref](https://github.com/meowsus/cookbook/pull/42))
+
 # September 23 2025:
 
 ## Removing ShadCN & Storybook
