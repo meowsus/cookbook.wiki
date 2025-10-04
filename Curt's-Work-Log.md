@@ -1,3 +1,13 @@
+# October 4 2025
+
+Took some time off for some existential freakouts, but I'm back now.
+
+## Workflow Woes
+
+Renovate has been working well, besides the fact that I'll need to do some more work to automate merges. Currently, I have to manually approve its PRs and wait for it to merge whenever it feels like it. This process could be improved. ([ref](https://github.com/meowsus/cookbook/issues/53))
+
+One of its PRs started failing. It was the major upgrade for the Setup Node GitHub Action. This caused me to look more critically at the code I had Claude shit out for me. In the end I just reduced the jobs to `format` -> `build`, since `next build` runs the linter (for now, but not in Next 16) and typechecking for us. ([ref](https://github.com/meowsus/cookbook/pull/46))
+
 # September 24-26 2025:
 
 ## Add daisyUI
