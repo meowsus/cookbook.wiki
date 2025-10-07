@@ -1,3 +1,22 @@
+# October 5-6 2025
+
+## Making Sources universal
+
+I addressed [this ticket](https://github.com/meowsus/cookbook/issues/22) a bit. The PR isn't ready because
+
+1. We probably don't want these to ever be deleted
+2. A user probably wants to be able to see their own added sources
+3. We should probably have a UserSource table
+4. God I hate the name "Source"
+
+## Improved extraction spike
+
+I had Claude absolutely ravage [this ticket](https://github.com/meowsus/cookbook/issues/5). It created a scoring algorithm which was deeply flawed and entirely too optimistic. Still noodling on this, but it made me realize that HTML extraction should probably be its own package, so we'll go a workspace monorepo model shortly. ([ref](https://github.com/meowsus/cookbook/issues/69))
+
+## Renovate improvements
+
+I installed the Renovate Auto-approve bot so that patches and minors can be merged automatically. I also set up better guardrails for Renovate to stop it from trying to merge upgrades that cause peer-dependency version warnings. ([ref](https://github.com/meowsus/cookbook/commit/91e344ac9d2d258690049f6649efaff457582697))
+
 # October 4 2025
 
 Took some time off for some existential freakouts, but I'm back now.
