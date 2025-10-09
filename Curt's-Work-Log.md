@@ -1,3 +1,9 @@
+# October 9 2025
+
+## Tying the room together
+
+I did a quick pass of layout design. ([ref](https://github.com/meowsus/cookbook/pull/80))
+
 # October 5-6 2025
 
 ## Making Sources universal
