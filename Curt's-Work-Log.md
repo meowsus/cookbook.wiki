@@ -1,3 +1,29 @@
+# October 11-16 2025
+
+# Moar and moar and moar UI updates
+
+Here's the final list:
+
+- https://github.com/meowsus/cookbook/pull/80
+- https://github.com/meowsus/cookbook/pull/86
+- https://github.com/meowsus/cookbook/pull/88
+- https://github.com/meowsus/cookbook/pull/89
+- https://github.com/meowsus/cookbook/pull/97
+- https://github.com/meowsus/cookbook/pull/99
+- https://github.com/meowsus/cookbook/pull/110
+
+We'll get Storybook next, so we can get all these components out of the `app/` directory, but now that the Recipe model is in I'm getting itchy to work on the real meat n' potatoes of the project.
+
+# October 10 2025
+
+# User & User Source tickets
+
+I realized that we'll need `User` roles ([ref](https://github.com/meowsus/cookbook/issues/84)) to be able to unlock a `UserSource` table ([ref](https://github.com/meowsus/cookbook/issues/22#issuecomment-3390022782)). The gist being that `User.role === admin` users can delete whatever the heck they want, but Users should only be able to delete sources that they've identified as theirs.
+
+# Moar UI updates
+
+I'm also just sort of taking a break and doing UI work.
+
 # October 9 2025
 
 ## Tying the room together
